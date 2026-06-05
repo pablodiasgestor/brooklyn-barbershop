@@ -1,0 +1,4 @@
+name = "brooklyn-barbershop"
+pages_build_output_dir = "dist/client"
+compatibility_date = "2026-06-05"
+compatibility_flags = ["nodejs_compat"]
